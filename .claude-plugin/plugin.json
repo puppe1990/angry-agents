@@ -1,0 +1,8 @@
+{
+  "name": "angry-agents",
+  "description": "Structured assertive-critic skill for rigorous review, bounded blocking, and safe escalation.",
+  "author": {
+    "name": "matheuspuppe"
+  },
+  "notes": "No auto-activation hooks in v1"
+}
