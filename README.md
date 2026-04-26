@@ -43,12 +43,12 @@ Default: `2`.
 
 ## Install
 
-Use `angry-agents/SKILL.md` or `skills/angry-agents/SKILL.md` as the install surface for the main skill. Pair it with `angry-review` for artifact review and `angry-referee` for arbitration.
+Use `angry-agents/SKILL.md` as the canonical main skill. The file at `skills/angry-agents/SKILL.md` is the install-facing mirror and should stay byte-for-byte identical. Pair the main skill with `angry-review` for artifact review and `angry-referee` for arbitration.
 
 ## Repo Layout
 
-- `angry-agents/SKILL.md`: canonical skill
-- `skills/angry-agents/SKILL.md`: install-facing copy
+- `angry-agents/SKILL.md`: canonical skill source of truth
+- `skills/angry-agents/SKILL.md`: install-facing mirror of the canonical skill
 - `skills/angry-review/SKILL.md`: artifact review helper
 - `skills/angry-referee/SKILL.md`: arbitration helper
 - `playbooks/`: usage patterns

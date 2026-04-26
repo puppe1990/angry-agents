@@ -1,6 +1,6 @@
 # Contributing
 
-Keep the main skill, install copy, playbooks, and subskills aligned.
+Keep the canonical main skill and the install-facing copy aligned. The source of truth is `angry-agents/SKILL.md`; `skills/angry-agents/SKILL.md` must stay identical.
 
 ## Rules
 
